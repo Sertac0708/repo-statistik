@@ -22,13 +22,13 @@ This repo is the guide and the result at the same time. The block below is rewri
 tool every Monday with the numbers of our public repos.
 
 <!-- statistik:start -->
-As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will be overwritten.
+As of 2026-11-30 17:53 UTC. This block is written by the tool; manual edits will be overwritten.
 
 ### Sertac0708/feature-scout
 
 - Stars 2 · Forks 0 · Watchers 1 · open issues 0
-- Last 14 days per GitHub: 160 clones from 148 machines, 0 views from 0 visitors
-- Since recording began (2026-09-28): 1098 clones, 12 views
+- Last 14 days per GitHub: 22 clones from 11 machines, 2 views from 1 visitors
+- Since recording began (2026-09-28): 1104 clones, 14 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/feature-scout-dunkel.svg">
@@ -37,6 +37,7 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-11-23 | 6 | 2 | 7 |
 | 2026-11-16 | 16 | 0 | 7 |
 | 2026-11-09 | 144 | 0 | 7 |
 | 2026-11-02 | 174 | 0 | 7 |
@@ -44,13 +45,12 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 | 2026-10-19 | 177 | 0 | 7 |
 | 2026-10-12 | 180 | 0 | 7 |
 | 2026-10-05 | 117 | 6 | 7 |
-| 2026-09-28 | 113 | 6 | 7 |
 
 ### Sertac0708/siteground-deploy
 
 - Stars 0 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 11 clones from 8 machines, 0 views from 0 visitors
-- Since recording began (2026-10-02): 99 clones, 15 views
+- Last 14 days per GitHub: 9 clones from 8 machines, 0 views from 0 visitors
+- Since recording began (2026-10-02): 105 clones, 15 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/siteground-deploy-dunkel.svg">
@@ -59,6 +59,7 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-11-23 | 6 | 0 | 7 |
 | 2026-11-16 | 3 | 0 | 7 |
 | 2026-11-09 | 8 | 0 | 7 |
 | 2026-11-02 | 7 | 0 | 7 |
@@ -66,13 +67,12 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 | 2026-10-19 | 6 | 0 | 7 |
 | 2026-10-12 | 8 | 0 | 7 |
 | 2026-10-05 | 10 | 0 | 7 |
-| 2026-09-28 | 49 | 0 | 7 |
 
 ### Sertac0708/github-repo-pruefer
 
 - Stars 1 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 205 clones from 169 machines, 5 views from 2 visitors
-- Since recording began (2026-09-27): 1312 clones, 31 views
+- Last 14 days per GitHub: 79 clones from 41 machines, 7 views from 3 visitors
+- Since recording began (2026-09-27): 1341 clones, 33 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/github-repo-pruefer-dunkel.svg">
@@ -81,6 +81,7 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-11-23 | 29 | 2 | 7 |
 | 2026-11-16 | 50 | 5 | 7 |
 | 2026-11-09 | 155 | 0 | 7 |
 | 2026-11-02 | 204 | 0 | 7 |
@@ -88,15 +89,14 @@ As of 2026-11-23 16:55 UTC. This block is written by the tool; manual edits will
 | 2026-10-19 | 209 | 1 | 7 |
 | 2026-10-12 | 230 | 3 | 7 |
 | 2026-10-05 | 146 | 3 | 7 |
-| 2026-09-28 | 43 | 9 | 7 |
 
 Referrers (unique visitors, 14 days): Google (1), github.com (1)
 
 ### Sertac0708/repo-statistik
 
 - Stars 0 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 43 clones from 27 machines, 0 views from 0 visitors
-- Since recording began (2026-10-07): 273 clones, 13 views
+- Last 14 days per GitHub: 39 clones from 25 machines, 0 views from 0 visitors
+- Since recording began (2026-10-07): 300 clones, 13 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/repo-statistik-dunkel.svg">
@@ -105,6 +105,7 @@ Referrers (unique visitors, 14 days): Google (1), github.com (1)
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-11-23 | 27 | 0 | 7 |
 | 2026-11-16 | 12 | 0 | 7 |
 | 2026-11-09 | 31 | 0 | 7 |
 | 2026-11-02 | 25 | 0 | 7 |

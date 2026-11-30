@@ -1,7 +1,7 @@
 {
   "repo": "Sertac0708/repo-statistik",
   "aufzeichnung_seit": "2026-10-07",
-  "aktualisiert": "2026-11-23 16:55 UTC",
+  "aktualisiert": "2026-11-30 17:53 UTC",
   "tage": {
     "2026-09-24": {
       "aufrufe": 0,
@@ -362,6 +362,48 @@
       "aufrufe_eindeutig": 0,
       "klone": 0,
       "klone_eindeutig": 0
+    },
+    "2026-11-23": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 8,
+      "klone_eindeutig": 5
+    },
+    "2026-11-24": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 15,
+      "klone_eindeutig": 9
+    },
+    "2026-11-25": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 0,
+      "klone_eindeutig": 0
+    },
+    "2026-11-26": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 2,
+      "klone_eindeutig": 1
+    },
+    "2026-11-27": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 0,
+      "klone_eindeutig": 0
+    },
+    "2026-11-28": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 1,
+      "klone_eindeutig": 1
+    },
+    "2026-11-29": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 1,
+      "klone_eindeutig": 1
     }
   },
   "verlauf": [
@@ -463,6 +505,17 @@
       "aufrufe_eindeutig_14t": 0,
       "klone_14t": 43,
       "klone_eindeutig_14t": 27
+    },
+    {
+      "datum": "2026-11-30",
+      "sterne": 0,
+      "forks": 0,
+      "beobachter": 0,
+      "issues_offen": 0,
+      "aufrufe_14t": 0,
+      "aufrufe_eindeutig_14t": 0,
+      "klone_14t": 39,
+      "klone_eindeutig_14t": 25
     }
   ],
   "verweise": {
@@ -498,7 +551,8 @@
     "2026-11-02": [],
     "2026-11-09": [],
     "2026-11-16": [],
-    "2026-11-23": []
+    "2026-11-23": [],
+    "2026-11-30": []
   },
   "pfade": {
     "2026-10-07": [],
@@ -623,7 +677,8 @@
     "2026-11-02": [],
     "2026-11-09": [],
     "2026-11-16": [],
-    "2026-11-23": []
+    "2026-11-23": [],
+    "2026-11-30": []
   },
   "erstellt": "2026-10-07"
 }
