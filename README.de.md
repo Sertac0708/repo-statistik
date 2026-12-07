@@ -22,13 +22,13 @@ Dieses Repo ist Anleitung und Ergebnis zugleich. Der Block unten wird jeden Mont
 Werkzeug neu geschrieben, mit den Zahlen unserer öffentlichen Repos.
 
 <!-- statistik:start -->
-Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
+Stand: 2026-12-07 17:57 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
 
 ### Sertac0708/feature-scout
 
 - Sterne 2 · Forks 0 · Beobachter 1 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 22 Klone von 11 Rechnern, 2 Aufrufe von 1 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-28): 1104 Klone, 14 Aufrufe
+- Letzte 14 Tage laut GitHub: 19 Klone von 12 Rechnern, 2 Aufrufe von 1 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-28): 1117 Klone, 14 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/feature-scout-dunkel.svg">
@@ -37,6 +37,7 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-11-30 | 13 | 0 | 7 |
 | 2026-11-23 | 6 | 2 | 7 |
 | 2026-11-16 | 16 | 0 | 7 |
 | 2026-11-09 | 144 | 0 | 7 |
@@ -44,13 +45,12 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 | 2026-10-26 | 177 | 0 | 7 |
 | 2026-10-19 | 177 | 0 | 7 |
 | 2026-10-12 | 180 | 0 | 7 |
-| 2026-10-05 | 117 | 6 | 7 |
 
 ### Sertac0708/siteground-deploy
 
 - Sterne 0 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 9 Klone von 8 Rechnern, 0 Aufrufe von 0 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-02): 105 Klone, 15 Aufrufe
+- Letzte 14 Tage laut GitHub: 10 Klone von 8 Rechnern, 0 Aufrufe von 0 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-02): 109 Klone, 15 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/siteground-deploy-dunkel.svg">
@@ -59,6 +59,7 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-11-30 | 4 | 0 | 7 |
 | 2026-11-23 | 6 | 0 | 7 |
 | 2026-11-16 | 3 | 0 | 7 |
 | 2026-11-09 | 8 | 0 | 7 |
@@ -66,13 +67,12 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 | 2026-10-26 | 8 | 15 | 7 |
 | 2026-10-19 | 6 | 0 | 7 |
 | 2026-10-12 | 8 | 0 | 7 |
-| 2026-10-05 | 10 | 0 | 7 |
 
 ### Sertac0708/github-repo-pruefer
 
 - Sterne 1 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 79 Klone von 41 Rechnern, 7 Aufrufe von 3 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-27): 1341 Klone, 33 Aufrufe
+- Letzte 14 Tage laut GitHub: 98 Klone von 56 Rechnern, 6 Aufrufe von 4 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-27): 1410 Klone, 37 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/github-repo-pruefer-dunkel.svg">
@@ -81,6 +81,7 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-11-30 | 69 | 4 | 7 |
 | 2026-11-23 | 29 | 2 | 7 |
 | 2026-11-16 | 50 | 5 | 7 |
 | 2026-11-09 | 155 | 0 | 7 |
@@ -88,15 +89,14 @@ Stand: 2026-11-30 17:53 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 | 2026-10-26 | 199 | 0 | 7 |
 | 2026-10-19 | 209 | 1 | 7 |
 | 2026-10-12 | 230 | 3 | 7 |
-| 2026-10-05 | 146 | 3 | 7 |
 
-Verweise (eindeutige Besucher, 14 Tage): Google (1), github.com (1)
+Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 ### Sertac0708/repo-statistik
 
 - Sterne 0 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 39 Klone von 25 Rechnern, 0 Aufrufe von 0 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-07): 300 Klone, 13 Aufrufe
+- Letzte 14 Tage laut GitHub: 77 Klone von 53 Rechnern, 0 Aufrufe von 0 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-07): 350 Klone, 13 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/repo-statistik-dunkel.svg">
@@ -105,6 +105,7 @@ Verweise (eindeutige Besucher, 14 Tage): Google (1), github.com (1)
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-11-30 | 50 | 0 | 7 |
 | 2026-11-23 | 27 | 0 | 7 |
 | 2026-11-16 | 12 | 0 | 7 |
 | 2026-11-09 | 31 | 0 | 7 |
@@ -112,7 +113,6 @@ Verweise (eindeutige Besucher, 14 Tage): Google (1), github.com (1)
 | 2026-10-26 | 26 | 0 | 7 |
 | 2026-10-19 | 19 | 0 | 7 |
 | 2026-10-12 | 24 | 3 | 7 |
-| 2026-10-05 | 136 | 10 | 7 |
 <!-- statistik:end -->
 
 ## So funktioniert es
