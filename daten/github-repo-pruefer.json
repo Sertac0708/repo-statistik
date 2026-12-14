@@ -1,7 +1,7 @@
 {
   "repo": "Sertac0708/github-repo-pruefer",
   "aufzeichnung_seit": "2026-09-27",
-  "aktualisiert": "2026-12-07 17:57 UTC",
+  "aktualisiert": "2026-12-14 23:58 UTC",
   "tage": {
     "2026-09-23": {
       "aufrufe": 0,
@@ -452,6 +452,48 @@
       "aufrufe_eindeutig": 2,
       "klone": 3,
       "klone_eindeutig": 3
+    },
+    "2026-12-07": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 7,
+      "klone_eindeutig": 4
+    },
+    "2026-12-08": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 8,
+      "klone_eindeutig": 4
+    },
+    "2026-12-09": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 30,
+      "klone_eindeutig": 6
+    },
+    "2026-12-10": {
+      "aufrufe": 4,
+      "aufrufe_eindeutig": 3,
+      "klone": 7,
+      "klone_eindeutig": 6
+    },
+    "2026-12-11": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 13,
+      "klone_eindeutig": 9
+    },
+    "2026-12-12": {
+      "aufrufe": 1,
+      "aufrufe_eindeutig": 1,
+      "klone": 1,
+      "klone_eindeutig": 1
+    },
+    "2026-12-13": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 6,
+      "klone_eindeutig": 5
     }
   },
   "verlauf": [
@@ -575,6 +617,17 @@
       "aufrufe_eindeutig_14t": 4,
       "klone_14t": 98,
       "klone_eindeutig_14t": 56
+    },
+    {
+      "datum": "2026-12-14",
+      "sterne": 1,
+      "forks": 0,
+      "beobachter": 0,
+      "issues_offen": 0,
+      "aufrufe_14t": 9,
+      "aufrufe_eindeutig_14t": 7,
+      "klone_14t": 141,
+      "klone_eindeutig_14t": 62
     }
   ],
   "verweise": {
@@ -641,6 +694,18 @@
       }
     ],
     "2026-12-07": [
+      {
+        "quelle": "github.com",
+        "aufrufe": 1,
+        "eindeutig": 1
+      }
+    ],
+    "2026-12-14": [
+      {
+        "quelle": "teams.public.onecdn.static.microsoft",
+        "aufrufe": 3,
+        "eindeutig": 2
+      },
       {
         "quelle": "github.com",
         "aufrufe": 1,
@@ -802,6 +867,18 @@
         "pfad": "/sertac0708/github-repo-pruefer",
         "aufrufe": 4,
         "eindeutig": 3
+      },
+      {
+        "pfad": "/Sertac0708/github-repo-pruefer",
+        "aufrufe": 2,
+        "eindeutig": 2
+      }
+    ],
+    "2026-12-14": [
+      {
+        "pfad": "/sertac0708/github-repo-pruefer",
+        "aufrufe": 7,
+        "eindeutig": 6
       },
       {
         "pfad": "/Sertac0708/github-repo-pruefer",

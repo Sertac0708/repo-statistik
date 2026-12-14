@@ -9,25 +9,26 @@
 <text x="36" y="76.7" font-size="11" text-anchor="end" fill="#8f8e86">200</text>
 <line x1="44" x2="704" y1="36.0" y2="36.0" stroke="#2a2f36" stroke-width="1"/>
 <text x="36" y="40.0" font-size="11" text-anchor="end" fill="#8f8e86">300</text>
-<path fill="#3987e5" d="M62.0,146 V122.1 Q62.0,118.1 66.0,118.1 H82.0 Q86.0,118.1 86.0,122.1 V146 Z"/>
-<text x="74.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">21.09.</text>
-<path fill="#3987e5" d="M122.0,146 V134.2 Q122.0,130.2 126.0,130.2 H142.0 Q146.0,130.2 146.0,134.2 V146 Z"/>
-<path fill="#3987e5" d="M182.0,146 V96.5 Q182.0,92.5 186.0,92.5 H202.0 Q206.0,92.5 206.0,96.5 V146 Z"/>
-<text x="194.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">05.10.</text>
-<path fill="#3987e5" d="M242.0,146 V65.7 Q242.0,61.7 246.0,61.7 H262.0 Q266.0,61.7 266.0,65.7 V146 Z"/>
-<text x="254.0" y="56.7" font-size="11" text-anchor="middle" fill="#c3c2b7">230</text>
-<path fill="#3987e5" d="M302.0,146 V73.4 Q302.0,69.4 306.0,69.4 H322.0 Q326.0,69.4 326.0,73.4 V146 Z"/>
-<text x="314.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">19.10.</text>
-<path fill="#3987e5" d="M362.0,146 V77.0 Q362.0,73.0 366.0,73.0 H382.0 Q386.0,73.0 386.0,77.0 V146 Z"/>
-<path fill="#3987e5" d="M422.0,146 V75.2 Q422.0,71.2 426.0,71.2 H442.0 Q446.0,71.2 446.0,75.2 V146 Z"/>
-<text x="434.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">02.11.</text>
-<path fill="#3987e5" d="M482.0,146 V93.2 Q482.0,89.2 486.0,89.2 H502.0 Q506.0,89.2 506.0,93.2 V146 Z"/>
-<path fill="#3987e5" d="M542.0,146 V131.7 Q542.0,127.7 546.0,127.7 H562.0 Q566.0,127.7 566.0,131.7 V146 Z"/>
-<text x="554.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">16.11.</text>
-<path fill="#3987e5" d="M602.0,146 V139.4 Q602.0,135.4 606.0,135.4 H622.0 Q626.0,135.4 626.0,139.4 V146 Z"/>
-<path fill="#3987e5" d="M662.0,146 V124.7 Q662.0,120.7 666.0,120.7 H682.0 Q686.0,120.7 686.0,124.7 V146 Z"/>
-<text x="674.0" y="115.7" font-size="11" text-anchor="middle" fill="#c3c2b7">69</text>
-<text x="674.0" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">30.11.</text>
+<path fill="#3987e5" d="M59.5,146 V122.1 Q59.5,118.1 63.5,118.1 H79.5 Q83.5,118.1 83.5,122.1 V146 Z"/>
+<path fill="#3987e5" d="M114.5,146 V134.2 Q114.5,130.2 118.5,130.2 H134.5 Q138.5,130.2 138.5,134.2 V146 Z"/>
+<text x="126.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">28.09.</text>
+<path fill="#3987e5" d="M169.5,146 V96.5 Q169.5,92.5 173.5,92.5 H189.5 Q193.5,92.5 193.5,96.5 V146 Z"/>
+<path fill="#3987e5" d="M224.5,146 V65.7 Q224.5,61.7 228.5,61.7 H244.5 Q248.5,61.7 248.5,65.7 V146 Z"/>
+<text x="236.5" y="56.7" font-size="11" text-anchor="middle" fill="#c3c2b7">230</text>
+<text x="236.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">12.10.</text>
+<path fill="#3987e5" d="M279.5,146 V73.4 Q279.5,69.4 283.5,69.4 H299.5 Q303.5,69.4 303.5,73.4 V146 Z"/>
+<path fill="#3987e5" d="M334.5,146 V77.0 Q334.5,73.0 338.5,73.0 H354.5 Q358.5,73.0 358.5,77.0 V146 Z"/>
+<text x="346.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">26.10.</text>
+<path fill="#3987e5" d="M389.5,146 V75.2 Q389.5,71.2 393.5,71.2 H409.5 Q413.5,71.2 413.5,75.2 V146 Z"/>
+<path fill="#3987e5" d="M444.5,146 V93.2 Q444.5,89.2 448.5,89.2 H464.5 Q468.5,89.2 468.5,93.2 V146 Z"/>
+<text x="456.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">09.11.</text>
+<path fill="#3987e5" d="M499.5,146 V131.7 Q499.5,127.7 503.5,127.7 H519.5 Q523.5,127.7 523.5,131.7 V146 Z"/>
+<path fill="#3987e5" d="M554.5,146 V139.4 Q554.5,135.4 558.5,135.4 H574.5 Q578.5,135.4 578.5,139.4 V146 Z"/>
+<text x="566.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">23.11.</text>
+<path fill="#3987e5" d="M609.5,146 V124.7 Q609.5,120.7 613.5,120.7 H629.5 Q633.5,120.7 633.5,124.7 V146 Z"/>
+<path fill="#3987e5" d="M664.5,146 V123.6 Q664.5,119.6 668.5,119.6 H684.5 Q688.5,119.6 688.5,123.6 V146 Z"/>
+<text x="676.5" y="114.6" font-size="11" text-anchor="middle" fill="#c3c2b7">72</text>
+<text x="676.5" y="162" font-size="11" text-anchor="middle" fill="#8f8e86">07.12.</text>
 <text x="44" y="194" font-size="13" font-weight="600" fill="#ffffff">Aufrufe je Woche</text>
 <line x1="44" x2="704" y1="324.0" y2="324.0" stroke="#3d434b" stroke-width="1"/>
 <text x="36" y="328.0" font-size="11" text-anchor="end" fill="#8f8e86">0</text>
@@ -35,20 +36,21 @@
 <text x="36" y="273.0" font-size="11" text-anchor="end" fill="#8f8e86">5</text>
 <line x1="44" x2="704" y1="214.0" y2="214.0" stroke="#2a2f36" stroke-width="1"/>
 <text x="36" y="218.0" font-size="11" text-anchor="end" fill="#8f8e86">10</text>
-<path fill="#d95926" d="M62.0,324 V218.0 Q62.0,214.0 66.0,214.0 H82.0 Q86.0,214.0 86.0,218.0 V324 Z"/>
-<text x="74.0" y="209.0" font-size="11" text-anchor="middle" fill="#c3c2b7">10</text>
-<text x="74.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">21.09.</text>
-<path fill="#d95926" d="M122.0,324 V229.0 Q122.0,225.0 126.0,225.0 H142.0 Q146.0,225.0 146.0,229.0 V324 Z"/>
-<path fill="#d95926" d="M182.0,324 V295.0 Q182.0,291.0 186.0,291.0 H202.0 Q206.0,291.0 206.0,295.0 V324 Z"/>
-<text x="194.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">05.10.</text>
-<path fill="#d95926" d="M242.0,324 V295.0 Q242.0,291.0 246.0,291.0 H262.0 Q266.0,291.0 266.0,295.0 V324 Z"/>
-<path fill="#d95926" d="M302.0,324 V317.0 Q302.0,313.0 306.0,313.0 H322.0 Q326.0,313.0 326.0,317.0 V324 Z"/>
-<text x="314.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">19.10.</text>
-<text x="434.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">02.11.</text>
-<path fill="#d95926" d="M542.0,324 V273.0 Q542.0,269.0 546.0,269.0 H562.0 Q566.0,269.0 566.0,273.0 V324 Z"/>
-<text x="554.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">16.11.</text>
-<path fill="#d95926" d="M602.0,324 V306.0 Q602.0,302.0 606.0,302.0 H622.0 Q626.0,302.0 626.0,306.0 V324 Z"/>
-<path fill="#d95926" d="M662.0,324 V284.0 Q662.0,280.0 666.0,280.0 H682.0 Q686.0,280.0 686.0,284.0 V324 Z"/>
-<text x="674.0" y="275.0" font-size="11" text-anchor="middle" fill="#c3c2b7">4</text>
-<text x="674.0" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">30.11.</text>
+<path fill="#d95926" d="M59.5,324 V218.0 Q59.5,214.0 63.5,214.0 H79.5 Q83.5,214.0 83.5,218.0 V324 Z"/>
+<text x="71.5" y="209.0" font-size="11" text-anchor="middle" fill="#c3c2b7">10</text>
+<path fill="#d95926" d="M114.5,324 V229.0 Q114.5,225.0 118.5,225.0 H134.5 Q138.5,225.0 138.5,229.0 V324 Z"/>
+<text x="126.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">28.09.</text>
+<path fill="#d95926" d="M169.5,324 V295.0 Q169.5,291.0 173.5,291.0 H189.5 Q193.5,291.0 193.5,295.0 V324 Z"/>
+<path fill="#d95926" d="M224.5,324 V295.0 Q224.5,291.0 228.5,291.0 H244.5 Q248.5,291.0 248.5,295.0 V324 Z"/>
+<text x="236.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">12.10.</text>
+<path fill="#d95926" d="M279.5,324 V317.0 Q279.5,313.0 283.5,313.0 H299.5 Q303.5,313.0 303.5,317.0 V324 Z"/>
+<text x="346.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">26.10.</text>
+<text x="456.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">09.11.</text>
+<path fill="#d95926" d="M499.5,324 V273.0 Q499.5,269.0 503.5,269.0 H519.5 Q523.5,269.0 523.5,273.0 V324 Z"/>
+<path fill="#d95926" d="M554.5,324 V306.0 Q554.5,302.0 558.5,302.0 H574.5 Q578.5,302.0 578.5,306.0 V324 Z"/>
+<text x="566.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">23.11.</text>
+<path fill="#d95926" d="M609.5,324 V284.0 Q609.5,280.0 613.5,280.0 H629.5 Q633.5,280.0 633.5,284.0 V324 Z"/>
+<path fill="#d95926" d="M664.5,324 V273.0 Q664.5,269.0 668.5,269.0 H684.5 Q688.5,269.0 688.5,273.0 V324 Z"/>
+<text x="676.5" y="264.0" font-size="11" text-anchor="middle" fill="#c3c2b7">5</text>
+<text x="676.5" y="340" font-size="11" text-anchor="middle" fill="#8f8e86">07.12.</text>
 </svg>
