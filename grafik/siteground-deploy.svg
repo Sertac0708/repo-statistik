@@ -9,25 +9,26 @@
 <text x="36" y="76.7" font-size="11" text-anchor="end" fill="#6b6a66">40</text>
 <line x1="44" x2="704" y1="36.0" y2="36.0" stroke="#e6e5e1" stroke-width="1"/>
 <text x="36" y="40.0" font-size="11" text-anchor="end" fill="#6b6a66">60</text>
-<path fill="#2a78d6" d="M62.0,146 V60.2 Q62.0,56.2 66.0,56.2 H82.0 Q86.0,56.2 86.0,60.2 V146 Z"/>
-<text x="74.0" y="51.2" font-size="11" text-anchor="middle" fill="#52514e">49</text>
-<text x="74.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">28.09.</text>
-<path fill="#2a78d6" d="M122.0,146 V131.7 Q122.0,127.7 126.0,127.7 H142.0 Q146.0,127.7 146.0,131.7 V146 Z"/>
-<path fill="#2a78d6" d="M182.0,146 V135.3 Q182.0,131.3 186.0,131.3 H202.0 Q206.0,131.3 206.0,135.3 V146 Z"/>
-<text x="194.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">12.10.</text>
-<path fill="#2a78d6" d="M242.0,146 V139.0 Q242.0,135.0 246.0,135.0 H262.0 Q266.0,135.0 266.0,139.0 V146 Z"/>
-<path fill="#2a78d6" d="M302.0,146 V135.3 Q302.0,131.3 306.0,131.3 H322.0 Q326.0,131.3 326.0,135.3 V146 Z"/>
-<text x="314.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">26.10.</text>
-<path fill="#2a78d6" d="M362.0,146 V137.2 Q362.0,133.2 366.0,133.2 H382.0 Q386.0,133.2 386.0,137.2 V146 Z"/>
-<path fill="#2a78d6" d="M422.0,146 V135.3 Q422.0,131.3 426.0,131.3 H442.0 Q446.0,131.3 446.0,135.3 V146 Z"/>
-<text x="434.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">09.11.</text>
-<path fill="#2a78d6" d="M482.0,146 V144.5 Q482.0,140.5 486.0,140.5 H502.0 Q506.0,140.5 506.0,144.5 V146 Z"/>
-<path fill="#2a78d6" d="M542.0,146 V139.0 Q542.0,135.0 546.0,135.0 H562.0 Q566.0,135.0 566.0,139.0 V146 Z"/>
-<text x="554.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">23.11.</text>
-<path fill="#2a78d6" d="M602.0,146 V142.7 Q602.0,138.7 606.0,138.7 H622.0 Q626.0,138.7 626.0,142.7 V146 Z"/>
-<path fill="#2a78d6" d="M662.0,146 V135.3 Q662.0,131.3 666.0,131.3 H682.0 Q686.0,131.3 686.0,135.3 V146 Z"/>
-<text x="674.0" y="126.3" font-size="11" text-anchor="middle" fill="#52514e">8</text>
-<text x="674.0" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">07.12.</text>
+<path fill="#2a78d6" d="M59.5,146 V60.2 Q59.5,56.2 63.5,56.2 H79.5 Q83.5,56.2 83.5,60.2 V146 Z"/>
+<text x="71.5" y="51.2" font-size="11" text-anchor="middle" fill="#52514e">49</text>
+<path fill="#2a78d6" d="M114.5,146 V131.7 Q114.5,127.7 118.5,127.7 H134.5 Q138.5,127.7 138.5,131.7 V146 Z"/>
+<text x="126.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">05.10.</text>
+<path fill="#2a78d6" d="M169.5,146 V135.3 Q169.5,131.3 173.5,131.3 H189.5 Q193.5,131.3 193.5,135.3 V146 Z"/>
+<path fill="#2a78d6" d="M224.5,146 V139.0 Q224.5,135.0 228.5,135.0 H244.5 Q248.5,135.0 248.5,139.0 V146 Z"/>
+<text x="236.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">19.10.</text>
+<path fill="#2a78d6" d="M279.5,146 V135.3 Q279.5,131.3 283.5,131.3 H299.5 Q303.5,131.3 303.5,135.3 V146 Z"/>
+<path fill="#2a78d6" d="M334.5,146 V137.2 Q334.5,133.2 338.5,133.2 H354.5 Q358.5,133.2 358.5,137.2 V146 Z"/>
+<text x="346.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">02.11.</text>
+<path fill="#2a78d6" d="M389.5,146 V135.3 Q389.5,131.3 393.5,131.3 H409.5 Q413.5,131.3 413.5,135.3 V146 Z"/>
+<path fill="#2a78d6" d="M444.5,146 V144.5 Q444.5,140.5 448.5,140.5 H464.5 Q468.5,140.5 468.5,144.5 V146 Z"/>
+<text x="456.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">16.11.</text>
+<path fill="#2a78d6" d="M499.5,146 V139.0 Q499.5,135.0 503.5,135.0 H519.5 Q523.5,135.0 523.5,139.0 V146 Z"/>
+<path fill="#2a78d6" d="M554.5,146 V142.7 Q554.5,138.7 558.5,138.7 H574.5 Q578.5,138.7 578.5,142.7 V146 Z"/>
+<text x="566.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">30.11.</text>
+<path fill="#2a78d6" d="M609.5,146 V135.3 Q609.5,131.3 613.5,131.3 H629.5 Q633.5,131.3 633.5,135.3 V146 Z"/>
+<path fill="#2a78d6" d="M664.5,146 V142.7 Q664.5,138.7 668.5,138.7 H684.5 Q688.5,138.7 688.5,142.7 V146 Z"/>
+<text x="676.5" y="133.7" font-size="11" text-anchor="middle" fill="#52514e">4</text>
+<text x="676.5" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">14.12.</text>
 <text x="44" y="194" font-size="13" font-weight="600" fill="#0b0b0b">Aufrufe je Woche</text>
 <line x1="44" x2="704" y1="324.0" y2="324.0" stroke="#c9c8c3" stroke-width="1"/>
 <text x="36" y="328.0" font-size="11" text-anchor="end" fill="#6b6a66">0</text>
@@ -37,12 +38,14 @@
 <text x="36" y="254.7" font-size="11" text-anchor="end" fill="#6b6a66">10</text>
 <line x1="44" x2="704" y1="214.0" y2="214.0" stroke="#e6e5e1" stroke-width="1"/>
 <text x="36" y="218.0" font-size="11" text-anchor="end" fill="#6b6a66">15</text>
-<text x="74.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">28.09.</text>
-<text x="194.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">12.10.</text>
-<path fill="#eb6834" d="M302.0,324 V218.0 Q302.0,214.0 306.0,214.0 H322.0 Q326.0,214.0 326.0,218.0 V324 Z"/>
-<text x="314.0" y="209.0" font-size="11" text-anchor="middle" fill="#52514e">15</text>
-<text x="314.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">26.10.</text>
-<text x="434.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">09.11.</text>
-<text x="554.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">23.11.</text>
-<text x="674.0" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">07.12.</text>
+<text x="126.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">05.10.</text>
+<text x="236.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">19.10.</text>
+<path fill="#eb6834" d="M279.5,324 V218.0 Q279.5,214.0 283.5,214.0 H299.5 Q303.5,214.0 303.5,218.0 V324 Z"/>
+<text x="291.5" y="209.0" font-size="11" text-anchor="middle" fill="#52514e">15</text>
+<text x="346.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">02.11.</text>
+<text x="456.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">16.11.</text>
+<text x="566.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">30.11.</text>
+<path fill="#eb6834" d="M664.5,324 V320.7 Q664.5,316.7 668.5,316.7 H684.5 Q688.5,316.7 688.5,320.7 V324 Z"/>
+<text x="676.5" y="311.7" font-size="11" text-anchor="middle" fill="#52514e">1</text>
+<text x="676.5" y="340" font-size="11" text-anchor="middle" fill="#6b6a66">14.12.</text>
 </svg>
