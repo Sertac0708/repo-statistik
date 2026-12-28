@@ -22,13 +22,13 @@ Dieses Repo ist Anleitung und Ergebnis zugleich. Der Block unten wird jeden Mont
 Werkzeug neu geschrieben, mit den Zahlen unserer öffentlichen Repos.
 
 <!-- statistik:start -->
-Stand: 2026-12-21 13:52 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
+Stand: 2026-12-28 15:12 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
 
 ### Sertac0708/feature-scout
 
 - Sterne 2 · Forks 0 · Beobachter 1 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 21 Klone von 15 Rechnern, 1 Aufrufe von 1 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-28): 1138 Klone, 15 Aufrufe
+- Letzte 14 Tage laut GitHub: 34 Klone von 28 Rechnern, 3 Aufrufe von 3 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-28): 1164 Klone, 17 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/feature-scout-dunkel.svg">
@@ -37,6 +37,7 @@ Stand: 2026-12-21 13:52 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-12-21 | 26 | 2 | 7 |
 | 2026-12-14 | 8 | 1 | 7 |
 | 2026-12-07 | 13 | 0 | 7 |
 | 2026-11-30 | 13 | 0 | 7 |
@@ -44,15 +45,14 @@ Stand: 2026-12-21 13:52 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 | 2026-11-16 | 16 | 0 | 7 |
 | 2026-11-09 | 144 | 0 | 7 |
 | 2026-11-02 | 174 | 0 | 7 |
-| 2026-10-26 | 177 | 0 | 7 |
 
 Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 ### Sertac0708/siteground-deploy
 
 - Sterne 0 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 12 Klone von 9 Rechnern, 1 Aufrufe von 1 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-02): 121 Klone, 16 Aufrufe
+- Letzte 14 Tage laut GitHub: 16 Klone von 16 Rechnern, 1 Aufrufe von 1 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-02): 133 Klone, 16 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/siteground-deploy-dunkel.svg">
@@ -61,6 +61,7 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-12-21 | 12 | 0 | 7 |
 | 2026-12-14 | 4 | 1 | 7 |
 | 2026-12-07 | 8 | 0 | 7 |
 | 2026-11-30 | 4 | 0 | 7 |
@@ -68,13 +69,12 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 | 2026-11-16 | 3 | 0 | 7 |
 | 2026-11-09 | 8 | 0 | 7 |
 | 2026-11-02 | 7 | 0 | 7 |
-| 2026-10-26 | 8 | 15 | 7 |
 
 ### Sertac0708/github-repo-pruefer
 
 - Sterne 1 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 101 Klone von 47 Rechnern, 11 Aufrufe von 8 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-27): 1511 Klone, 48 Aufrufe
+- Letzte 14 Tage laut GitHub: 83 Klone von 68 Rechnern, 7 Aufrufe von 6 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-27): 1565 Klone, 49 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/github-repo-pruefer-dunkel.svg">
@@ -83,6 +83,7 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-12-21 | 54 | 1 | 7 |
 | 2026-12-14 | 29 | 6 | 7 |
 | 2026-12-07 | 72 | 5 | 7 |
 | 2026-11-30 | 69 | 4 | 7 |
@@ -90,15 +91,14 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 | 2026-11-16 | 50 | 5 | 7 |
 | 2026-11-09 | 155 | 0 | 7 |
 | 2026-11-02 | 204 | 0 | 7 |
-| 2026-10-26 | 199 | 0 | 7 |
 
-Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (3)
+Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (2)
 
 ### Sertac0708/repo-statistik
 
 - Sterne 0 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 47 Klone von 31 Rechnern, 0 Aufrufe von 0 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-07): 397 Klone, 13 Aufrufe
+- Letzte 14 Tage laut GitHub: 48 Klone von 34 Rechnern, 0 Aufrufe von 0 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-07): 415 Klone, 13 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/repo-statistik-dunkel.svg">
@@ -107,6 +107,7 @@ Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (3
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
+| 2026-12-21 | 18 | 0 | 7 |
 | 2026-12-14 | 30 | 0 | 7 |
 | 2026-12-07 | 17 | 0 | 7 |
 | 2026-11-30 | 50 | 0 | 7 |
@@ -114,7 +115,6 @@ Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (3
 | 2026-11-16 | 12 | 0 | 7 |
 | 2026-11-09 | 31 | 0 | 7 |
 | 2026-11-02 | 25 | 0 | 7 |
-| 2026-10-26 | 26 | 0 | 7 |
 <!-- statistik:end -->
 
 ## So funktioniert es
