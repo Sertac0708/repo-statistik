@@ -22,13 +22,13 @@ This repo is the guide and the result at the same time. The block below is rewri
 tool every Monday with the numbers of our public repos.
 
 <!-- statistik:start -->
-As of 2026-12-28 15:12 UTC. This block is written by the tool; manual edits will be overwritten.
+As of 2026-12-29 19:57 UTC. This block is written by the tool; manual edits will be overwritten.
 
 ### Sertac0708/feature-scout
 
 - Stars 2 · Forks 0 · Watchers 1 · open issues 0
-- Last 14 days per GitHub: 34 clones from 28 machines, 3 views from 3 visitors
-- Since recording began (2026-09-28): 1164 clones, 17 views
+- Last 14 days per GitHub: 35 clones from 28 machines, 3 views from 3 visitors
+- Since recording began (2026-09-28): 1166 clones, 17 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/feature-scout-dunkel.svg">
@@ -37,6 +37,7 @@ As of 2026-12-28 15:12 UTC. This block is written by the tool; manual edits will
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-12-28 | 2 | 0 | 1 |
 | 2026-12-21 | 26 | 2 | 7 |
 | 2026-12-14 | 8 | 1 | 7 |
 | 2026-12-07 | 13 | 0 | 7 |
@@ -44,15 +45,14 @@ As of 2026-12-28 15:12 UTC. This block is written by the tool; manual edits will
 | 2026-11-23 | 6 | 2 | 7 |
 | 2026-11-16 | 16 | 0 | 7 |
 | 2026-11-09 | 144 | 0 | 7 |
-| 2026-11-02 | 174 | 0 | 7 |
 
 Referrers (unique visitors, 14 days): github.com (1)
 
 ### Sertac0708/siteground-deploy
 
 - Stars 0 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 16 clones from 16 machines, 1 views from 1 visitors
-- Since recording began (2026-10-02): 133 clones, 16 views
+- Last 14 days per GitHub: 19 clones from 18 machines, 1 views from 1 visitors
+- Since recording began (2026-10-02): 136 clones, 16 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/siteground-deploy-dunkel.svg">
@@ -61,6 +61,7 @@ Referrers (unique visitors, 14 days): github.com (1)
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-12-28 | 3 | 0 | 1 |
 | 2026-12-21 | 12 | 0 | 7 |
 | 2026-12-14 | 4 | 1 | 7 |
 | 2026-12-07 | 8 | 0 | 7 |
@@ -68,13 +69,12 @@ Referrers (unique visitors, 14 days): github.com (1)
 | 2026-11-23 | 6 | 0 | 7 |
 | 2026-11-16 | 3 | 0 | 7 |
 | 2026-11-09 | 8 | 0 | 7 |
-| 2026-11-02 | 7 | 0 | 7 |
 
 ### Sertac0708/github-repo-pruefer
 
 - Stars 1 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 83 clones from 68 machines, 7 views from 6 visitors
-- Since recording began (2026-09-27): 1565 clones, 49 views
+- Last 14 days per GitHub: 90 clones from 73 machines, 9 views from 7 visitors
+- Since recording began (2026-09-27): 1573 clones, 52 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/github-repo-pruefer-dunkel.svg">
@@ -83,6 +83,7 @@ Referrers (unique visitors, 14 days): github.com (1)
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-12-28 | 8 | 3 | 1 |
 | 2026-12-21 | 54 | 1 | 7 |
 | 2026-12-14 | 29 | 6 | 7 |
 | 2026-12-07 | 72 | 5 | 7 |
@@ -90,15 +91,14 @@ Referrers (unique visitors, 14 days): github.com (1)
 | 2026-11-23 | 29 | 2 | 7 |
 | 2026-11-16 | 50 | 5 | 7 |
 | 2026-11-09 | 155 | 0 | 7 |
-| 2026-11-02 | 204 | 0 | 7 |
 
-Referrers (unique visitors, 14 days): teams.public.onecdn.static.microsoft (2)
+Referrers (unique visitors, 14 days): teams.public.onecdn.static.microsoft (2), Google (1)
 
 ### Sertac0708/repo-statistik
 
-- Stars 0 · Forks 0 · Watchers 0 · open issues 0
-- Last 14 days per GitHub: 48 clones from 34 machines, 0 views from 0 visitors
-- Since recording began (2026-10-07): 415 clones, 13 views
+- Stars 0 · Forks 0 · Watchers 1 · open issues 0
+- Last 14 days per GitHub: 60 clones from 42 machines, 0 views from 0 visitors
+- Since recording began (2026-10-07): 433 clones, 13 views
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/repo-statistik-dunkel.svg">
@@ -107,6 +107,7 @@ Referrers (unique visitors, 14 days): teams.public.onecdn.static.microsoft (2)
 
 | Week of | Clones | Views | Days with data |
 |---|---:|---:|---:|
+| 2026-12-28 | 18 | 0 | 1 |
 | 2026-12-21 | 18 | 0 | 7 |
 | 2026-12-14 | 30 | 0 | 7 |
 | 2026-12-07 | 17 | 0 | 7 |
@@ -114,7 +115,6 @@ Referrers (unique visitors, 14 days): teams.public.onecdn.static.microsoft (2)
 | 2026-11-23 | 27 | 0 | 7 |
 | 2026-11-16 | 12 | 0 | 7 |
 | 2026-11-09 | 31 | 0 | 7 |
-| 2026-11-02 | 25 | 0 | 7 |
 <!-- statistik:end -->
 
 ## How it works

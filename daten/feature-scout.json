@@ -1,7 +1,7 @@
 {
   "repo": "Sertac0708/feature-scout",
   "aufzeichnung_seit": "2026-09-28",
-  "aktualisiert": "2026-12-28 15:12 UTC",
+  "aktualisiert": "2026-12-29 19:57 UTC",
   "tage": {
     "2026-09-23": {
       "aufrufe": 0,
@@ -578,6 +578,12 @@
       "aufrufe_eindeutig": 0,
       "klone": 1,
       "klone_eindeutig": 1
+    },
+    "2026-12-28": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 2,
+      "klone_eindeutig": 1
     }
   },
   "verlauf": [
@@ -734,6 +740,17 @@
       "aufrufe_eindeutig_14t": 3,
       "klone_14t": 34,
       "klone_eindeutig_14t": 28
+    },
+    {
+      "datum": "2026-12-29",
+      "sterne": 2,
+      "forks": 0,
+      "beobachter": 1,
+      "issues_offen": 0,
+      "aufrufe_14t": 3,
+      "aufrufe_eindeutig_14t": 3,
+      "klone_14t": 35,
+      "klone_eindeutig_14t": 28
     }
   ],
   "verweise": {
@@ -781,6 +798,13 @@
       }
     ],
     "2026-12-28": [
+      {
+        "quelle": "github.com",
+        "aufrufe": 1,
+        "eindeutig": 1
+      }
+    ],
+    "2026-12-29": [
       {
         "quelle": "github.com",
         "aufrufe": 1,
@@ -895,6 +919,13 @@
       }
     ],
     "2026-12-28": [
+      {
+        "pfad": "/Sertac0708/feature-scout",
+        "aufrufe": 3,
+        "eindeutig": 3
+      }
+    ],
+    "2026-12-29": [
       {
         "pfad": "/Sertac0708/feature-scout",
         "aufrufe": 3,
