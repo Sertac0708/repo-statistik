@@ -1,7 +1,7 @@
 {
   "repo": "Sertac0708/github-repo-pruefer",
   "aufzeichnung_seit": "2026-09-27",
-  "aktualisiert": "2026-12-29 19:57 UTC",
+  "aktualisiert": "2026-12-31 00:08 UTC",
   "tage": {
     "2026-09-23": {
       "aufrufe": 0,
@@ -584,6 +584,12 @@
       "aufrufe_eindeutig": 1,
       "klone": 8,
       "klone_eindeutig": 7
+    },
+    "2026-12-29": {
+      "aufrufe": 0,
+      "aufrufe_eindeutig": 0,
+      "klone": 3,
+      "klone_eindeutig": 3
     }
   },
   "verlauf": [
@@ -751,6 +757,17 @@
       "aufrufe_eindeutig_14t": 7,
       "klone_14t": 90,
       "klone_eindeutig_14t": 73
+    },
+    {
+      "datum": "2026-12-31",
+      "sterne": 1,
+      "forks": 0,
+      "beobachter": 0,
+      "issues_offen": 0,
+      "aufrufe_14t": 8,
+      "aufrufe_eindeutig_14t": 6,
+      "klone_14t": 88,
+      "klone_eindeutig_14t": 71
     }
   ],
   "verweise": {
@@ -858,6 +875,18 @@
       {
         "quelle": "Google",
         "aufrufe": 2,
+        "eindeutig": 1
+      }
+    ],
+    "2026-12-31": [
+      {
+        "quelle": "Google",
+        "aufrufe": 2,
+        "eindeutig": 1
+      },
+      {
+        "quelle": "teams.public.onecdn.static.microsoft",
+        "aufrufe": 1,
         "eindeutig": 1
       }
     ]
@@ -1097,6 +1126,33 @@
       },
       {
         "pfad": "/Sertac0708/github-repo-pruefer/releases/tag/v1.1.4",
+        "aufrufe": 1,
+        "eindeutig": 1
+      }
+    ],
+    "2026-12-31": [
+      {
+        "pfad": "/Sertac0708/github-repo-pruefer",
+        "aufrufe": 2,
+        "eindeutig": 2
+      },
+      {
+        "pfad": "/sertac0708/github-repo-pruefer/tree/e87889316c98bf03245beefcf71ff5dcc72328b3",
+        "aufrufe": 2,
+        "eindeutig": 2
+      },
+      {
+        "pfad": "/Sertac0708/github-repo-pruefer/blob/main/README.de.md",
+        "aufrufe": 2,
+        "eindeutig": 1
+      },
+      {
+        "pfad": "/Sertac0708/github-repo-pruefer/releases/tag/v1.1.4",
+        "aufrufe": 1,
+        "eindeutig": 1
+      },
+      {
+        "pfad": "/sertac0708/github-repo-pruefer",
         "aufrufe": 1,
         "eindeutig": 1
       }

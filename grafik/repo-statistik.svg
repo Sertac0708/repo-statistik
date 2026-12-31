@@ -28,8 +28,8 @@
 <path fill="#2a78d6" d="M565.1,146 V128.0 Q565.1,124.0 569.1,124.0 H585.1 Q589.1,124.0 589.1,128.0 V146 Z"/>
 <text x="577.1" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">14.12.</text>
 <path fill="#2a78d6" d="M615.8,146 V136.8 Q615.8,132.8 619.8,132.8 H635.8 Q639.8,132.8 639.8,136.8 V146 Z"/>
-<path fill="#2a78d6" d="M666.6,146 V136.8 Q666.6,132.8 670.6,132.8 H686.6 Q690.6,132.8 690.6,136.8 V146 Z"/>
-<text x="678.6" y="127.8" font-size="11" text-anchor="middle" fill="#52514e">18</text>
+<path fill="#2a78d6" d="M666.6,146 V127.3 Q666.6,123.3 670.6,123.3 H686.6 Q690.6,123.3 690.6,127.3 V146 Z"/>
+<text x="678.6" y="118.3" font-size="11" text-anchor="middle" fill="#52514e">31</text>
 <text x="678.6" y="162" font-size="11" text-anchor="middle" fill="#6b6a66">28.12.</text>
 <text x="44" y="194" font-size="13" font-weight="600" fill="#0b0b0b">Aufrufe je Woche</text>
 <line x1="44" x2="704" y1="324.0" y2="324.0" stroke="#c9c8c3" stroke-width="1"/>

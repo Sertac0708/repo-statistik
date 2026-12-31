@@ -22,13 +22,13 @@ Dieses Repo ist Anleitung und Ergebnis zugleich. Der Block unten wird jeden Mont
 Werkzeug neu geschrieben, mit den Zahlen unserer öffentlichen Repos.
 
 <!-- statistik:start -->
-Stand: 2026-12-29 19:57 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
+Stand: 2026-12-31 00:08 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderungen von Hand gehen verloren.
 
 ### Sertac0708/feature-scout
 
 - Sterne 2 · Forks 0 · Beobachter 1 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 35 Klone von 28 Rechnern, 3 Aufrufe von 3 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-28): 1166 Klone, 17 Aufrufe
+- Letzte 14 Tage laut GitHub: 35 Klone von 27 Rechnern, 3 Aufrufe von 3 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-28): 1167 Klone, 17 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/feature-scout-dunkel.svg">
@@ -37,7 +37,7 @@ Stand: 2026-12-29 19:57 UTC. Dieser Block wird vom Werkzeug geschrieben, Änderu
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
-| 2026-12-28 | 2 | 0 | 1 |
+| 2026-12-28 | 3 | 0 | 2 |
 | 2026-12-21 | 26 | 2 | 7 |
 | 2026-12-14 | 8 | 1 | 7 |
 | 2026-12-07 | 13 | 0 | 7 |
@@ -51,8 +51,8 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 ### Sertac0708/siteground-deploy
 
 - Sterne 0 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 19 Klone von 18 Rechnern, 1 Aufrufe von 1 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-02): 136 Klone, 16 Aufrufe
+- Letzte 14 Tage laut GitHub: 20 Klone von 18 Rechnern, 1 Aufrufe von 1 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-02): 138 Klone, 16 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/siteground-deploy-dunkel.svg">
@@ -61,7 +61,7 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
-| 2026-12-28 | 3 | 0 | 1 |
+| 2026-12-28 | 5 | 0 | 2 |
 | 2026-12-21 | 12 | 0 | 7 |
 | 2026-12-14 | 4 | 1 | 7 |
 | 2026-12-07 | 8 | 0 | 7 |
@@ -73,8 +73,8 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 ### Sertac0708/github-repo-pruefer
 
 - Sterne 1 · Forks 0 · Beobachter 0 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 90 Klone von 73 Rechnern, 9 Aufrufe von 7 Besuchern
-- Seit Aufzeichnungsbeginn (2026-09-27): 1573 Klone, 52 Aufrufe
+- Letzte 14 Tage laut GitHub: 88 Klone von 71 Rechnern, 8 Aufrufe von 6 Besuchern
+- Seit Aufzeichnungsbeginn (2026-09-27): 1576 Klone, 52 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/github-repo-pruefer-dunkel.svg">
@@ -83,7 +83,7 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
-| 2026-12-28 | 8 | 3 | 1 |
+| 2026-12-28 | 11 | 3 | 2 |
 | 2026-12-21 | 54 | 1 | 7 |
 | 2026-12-14 | 29 | 6 | 7 |
 | 2026-12-07 | 72 | 5 | 7 |
@@ -92,13 +92,13 @@ Verweise (eindeutige Besucher, 14 Tage): github.com (1)
 | 2026-11-16 | 50 | 5 | 7 |
 | 2026-11-09 | 155 | 0 | 7 |
 
-Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (2), Google (1)
+Verweise (eindeutige Besucher, 14 Tage): Google (1), teams.public.onecdn.static.microsoft (1)
 
 ### Sertac0708/repo-statistik
 
 - Sterne 0 · Forks 0 · Beobachter 1 · offene Issues 0
-- Letzte 14 Tage laut GitHub: 60 Klone von 42 Rechnern, 0 Aufrufe von 0 Besuchern
-- Seit Aufzeichnungsbeginn (2026-10-07): 433 Klone, 13 Aufrufe
+- Letzte 14 Tage laut GitHub: 53 Klone von 36 Rechnern, 0 Aufrufe von 0 Besuchern
+- Seit Aufzeichnungsbeginn (2026-10-07): 446 Klone, 13 Aufrufe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="grafik/repo-statistik-dunkel.svg">
@@ -107,7 +107,7 @@ Verweise (eindeutige Besucher, 14 Tage): teams.public.onecdn.static.microsoft (2
 
 | Woche ab | Klone | Aufrufe | Tage mit Daten |
 |---|---:|---:|---:|
-| 2026-12-28 | 18 | 0 | 1 |
+| 2026-12-28 | 31 | 0 | 2 |
 | 2026-12-21 | 18 | 0 | 7 |
 | 2026-12-14 | 30 | 0 | 7 |
 | 2026-12-07 | 17 | 0 | 7 |
